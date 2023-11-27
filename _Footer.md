@@ -1,0 +1,1 @@
+© Intelligo - 2023
